@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Boxchive — Phone-to-Cloud Archives</title>
+  <meta name="description" content="Boxchive turns volunteer phone scans into searchable archives for small museums, historical societies, and paper-heavy organizations." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="brand"><span class="logo">B</span> Boxchive</div>
+      <div class="navlinks"><a href="docs/PRD.md">PRD</a><a href="docs/GTM.md">GTM</a><a href="docs/CEO_REVIEW.md">CEO Review</a></div>
+    </nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">Cabinet to cloud for small institutions</p>
+        <h1>Empty the filing cabinet into a searchable archive — without a $50K scanning quote.</h1>
+        <p class="lede">Boxchive lets museum volunteers capture paper records by phone while AI extracts dates, names, document types, and provenance clues into a reviewable archive.</p>
+        <div class="cta-row"><a class="button" href="#dashboard">View prototype</a><a class="ghost" href="research/notes.md">Read research notes</a></div>
+      </div>
+      <div class="mock-phone" aria-label="mobile scanning mockup">
+        <div class="phone-top"></div>
+        <div class="scan-frame"><span>Board Minutes · 1978</span><div class="page-lines"></div></div>
+        <div class="capture-status"><strong>Quality: 94%</strong><span>No glare · Edges detected</span></div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="stats">
+      <article><span>27.1K</span><p>primary keyword volume</p></article>
+      <article><span>+516%</span><p>document digitization growth signal</p></article>
+      <article><span>8/10</span><p>opportunity + problem score</p></article>
+      <article><span>4/10</span><p>execution difficulty</p></article>
+    </section>
+
+    <section class="section split">
+      <div>
+        <p class="eyebrow">Narrow wedge</p>
+        <h2>Regional museums and historical societies first.</h2>
+        <p>They have valuable records, volunteer labor, low budgets, and urgent retrieval moments: grants, donor restrictions, board history, provenance questions, and exhibit research.</p>
+      </div>
+      <div class="pain-card">
+        <h3>Status quo</h3>
+        <ul>
+          <li>Enterprise vendor quote: <strong>$50K</strong></li>
+          <li>DIY phone scans: image dumps, weak search</li>
+          <li>Senior volunteers retire with institutional memory</li>
+          <li>Directors waste hours hunting one document</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section dashboard">
+      <div class="dash-head">
+        <div><p class="eyebrow">Sample dashboard</p><h2>Grant Evidence Sprint — Millbrook Museum</h2></div>
+        <button id="runScan">Process next batch</button>
+      </div>
+      <div class="dash-grid">
+        <aside class="queue">
+          <h3>Capture queue</h3>
+          <div class="batch active"><span>Box 04 / Folder 12</span><strong>214 pages</strong><em>Processing</em></div>
+          <div class="batch"><span>Donor Letters 1962-1971</span><strong>88 pages</strong><em>Review</em></div>
+          <div class="batch"><span>Exhibit Logs 1980s</span><strong>141 pages</strong><em>Ready</em></div>
+        </aside>
+        <section class="review-panel">
+          <div class="doc-preview">
+            <div class="paper"><h4>Board Minutes</h4><p>April 18, 1978</p><p>Motion approved to establish the summer education fund...</p></div>
+            <div class="tags"><span>Board minutes</span><span>Education</span><span>1978</span><span>Donor: H. Vance</span></div>
+          </div>
+          <div class="confidence">
+            <h3>AI extraction</h3>
+            <div class="bar"><span style="width:92%"></span></div><p>92% classification confidence</p>
+            <div class="fields"><label>Document type<input value="Board Minutes"></label><label>Named people<input value="Helen Vance, M. Ortiz"></label><label>Archive path<input value="/Board/Minutes/1978/04-April"></label></div>
+          </div>
+        </section>
+        <aside class="kpis">
+          <h3>Pilot KPIs</h3>
+          <div><strong id="pages">1,842</strong><span>pages captured</span></div>
+          <div><strong>91%</strong><span>sorting accuracy</span></div>
+          <div><strong>31 sec</strong><span>median retrieval</span></div>
+          <div><strong>$0.014</strong><span>clean page cost</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section workflow">
+      <p class="eyebrow">Workflow</p>
+      <h2>Volunteer-safe capture, archivist-grade review.</h2>
+      <div class="steps">
+        <article><span>1</span><h3>Label the box</h3><p>Staff defines collection, box, folder, and naming conventions before volunteers scan.</p></article>
+        <article><span>2</span><h3>Capture pages</h3><p>Phone QA catches glare, blur, cut-off pages, and page-order mistakes.</p></article>
+        <article><span>3</span><h3>Extract metadata</h3><p>OCR + AI suggests dates, names, document types, and provenance references.</p></article>
+        <article><span>4</span><h3>Approve + search</h3><p>Archivists approve low-risk batches and fix flagged pages with full source traceability.</p></article>
+      </div>
+    </section>
+
+    <section class="section pricing">
+      <p class="eyebrow">Offer ladder</p>
+      <h2>Priced below vendors, above hobby tools.</h2>
+      <div class="price-grid">
+        <article><h3>Trial</h3><strong>Free / 14 days</strong><p>100-page guided sample batch and Cabinet Risk Score.</p></article>
+        <article class="featured"><h3>Cabinet Sprint</h3><strong>$199/mo</strong><p>Up to 5,000 pages/month, capture app, review queue, searchable archive.</p></article>
+        <article><h3>Pro Processing</h3><strong>$0.05/page</strong><p>Complex pages, handwriting, priority review, advanced tagging.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Public build plan. Source research summarized from Ideabrowser; no private email metadata or tracking links included.</p>
+    <p><a href="docs/OFFICE_HOURS.md">Office Hours</a> · <a href="docs/ARCHITECTURE.md">Architecture</a> · <a href="docs/ROADMAP.md">Roadmap</a> · <a href="docs/RISKS.md">Risks</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
